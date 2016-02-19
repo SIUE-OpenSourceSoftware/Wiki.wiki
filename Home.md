@@ -9,6 +9,9 @@
   * Section 1 History  
   * Section 3.1 Computer Software
 
+* [Wikipedia Open Source Software Article](http://en.wikipedia.org/wiki/Open_source_software) - This article talks about the history and development philosophy of FOSS. Read:  
+  * Sections 1-3 History, Definition, and Open Source Development Model  
+  * Section 5 Current Applications and Adoption  
 * [Introduction to "The Cathedral and the Bazaar"](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/index.html#catbmain) - Eric 
 Raymond's "The Cathedral and the Bazaar" is a classic reading in FOSS.   
   * This article describes the beginnings of FOSS (briefly) by someone 
