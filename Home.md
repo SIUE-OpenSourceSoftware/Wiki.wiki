@@ -5,7 +5,7 @@
 
 * [History of the Open Source Initiative](http://opensource.org/history) - This article a brief overview of the start of the term "open source" and the OSI.
 
-* [Wikipedia Open Source Article(http://en.wikipedia.org/wiki/Open_source) - This article talks about the philosophy of open source. Read:  
+* [Wikipedia Open Source Article](http://en.wikipedia.org/wiki/Open_source) - This article talks about the philosophy of open source. Read:  
   * Section 1 History  
   * Section 3.1 Computer Software
 
