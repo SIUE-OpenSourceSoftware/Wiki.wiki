@@ -31,6 +31,6 @@ OSI. You may want to read the full article when you have time.
 * [Developer IRC chat room](https://wiki.openmrs.org/display/IRC/Home)
 * [OpenMRS ID Dashboard](https://id.openmrs.org)
   * There are a few things that this page recommends new developers do to let others know who they are:  
-     1 Login to [OpenMRS Talk](https://talk.openmrs.org/) using your OpenMRS ID and stay connected to the community.  
-     2 [Edit your Wiki Profile](https://wiki.openmrs.org/users/editmyprofile.action) so we can learn more about you.  
-     3 [Create your own Personal Space](http://wiki.openmrs.org/spaces/createpersonalspace.action) on the Wiki.  
+     1. Login to [OpenMRS Talk](https://talk.openmrs.org/) using your OpenMRS ID and stay connected to the community.  
+     2. [Edit your Wiki Profile](https://wiki.openmrs.org/users/editmyprofile.action) so we can learn more about you.  
+     3. [Create your own Personal Space](http://wiki.openmrs.org/spaces/createpersonalspace.action) on the Wiki.  
