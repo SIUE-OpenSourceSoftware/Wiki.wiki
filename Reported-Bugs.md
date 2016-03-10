@@ -9,4 +9,5 @@ requires knowledge on Java Server Page format.
 
 >In htmlFormEntry.js there is a reference to a 'hack' on line 326 which calls a function on line 550 that is not quite finished. Perhaps that is the culprit. 
 
->The bug will most likely be closed as the issue is upstream in the JQuery library. 
+
+>UPDATE: The bug will most likely be closed as the issue is upstream in the JQuery library. 
