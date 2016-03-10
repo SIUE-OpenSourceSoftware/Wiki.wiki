@@ -3,6 +3,7 @@
   * [Getting Started as a Developer wiki page](https://wiki.openmrs.org/display/docs/Getting+Started+as+a+Developer)
 * [Developer's Guide](http://go.openmrs.org/newdev-pdf)
   * An offline version is hosted in the 'Files' section of the SIUE OSS Wiki repository.
+  * [Introductory Issues](https://issues.openmrs.org/browse/TRUNK-1931?filter=10068)
 * [Developer IRC chat room](https://wiki.openmrs.org/display/IRC/Home)
 * [OpenMRS ID Dashboard](https://id.openmrs.org)
   * There are a few things that this page recommends new developers do to let others know who they are:  
