@@ -11,3 +11,5 @@ requires knowledge on Java Server Page format.
 
 
 >UPDATE: The bug will most likely be closed as the issue is upstream in the JQuery library. 
+
+Bug Closed
